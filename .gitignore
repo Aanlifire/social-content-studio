@@ -1,0 +1,10 @@
+﻿# Common local clutter
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
