@@ -1,6 +1,7 @@
 ﻿# Social Content Studio
 
 A public Codex skill for turning fragmented creator notes into review-ready social media drafts.
+This skill is also included in the full suite: https://github.com/Aanlifire/social-media-automation-skills
 
 ## What This Skill Does
 
